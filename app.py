@@ -4,7 +4,7 @@ import shutil
 import tempfile
 
 from flask import Flask, request, send_file, render_template_string
-import yt_dlp
+YoutubeDL
 import imageio_ffmpeg
 
 app = Flask(__name__)
